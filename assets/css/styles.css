@@ -10,9 +10,9 @@
   --cream-dark: #E8DEC6;
   --ink: #1A1F2E;
   --ink-soft: #2A2F3E;
-  --blue: #1E47B5;
-  --blue-deep: #15348A;
-  --blue-soft: #4A6FCE;
+  --blue: #5B6EC8;
+  --blue-deep: #3D52AA;
+  --blue-soft: #7B8EDA;
   --warm: #8B7355;
   --warm-soft: #B89E7C;
   --accent: #C73E3A;
@@ -75,7 +75,7 @@ a { color: inherit; text-decoration: none; transition: color var(--t-fast) var(-
   display: flex; align-items: center; justify-content: space-between; gap: 2rem;
 }
 .logo { display: flex; align-items: center; gap: 0.65rem; color: var(--blue); flex-shrink: 0; }
-.logo-mark { width: 38px; height: 38px; transition: transform var(--t-med) var(--ease); }
+.logo-mark { width: auto; height: 44px; transition: transform var(--t-med) var(--ease); }
 .logo:hover .logo-mark { transform: rotate(-8deg) scale(1.05); }
 .logo-text {
   font-family: var(--font-display); font-size: 1.7rem; font-weight: 500;
@@ -85,8 +85,8 @@ a { color: inherit; text-decoration: none; transition: color var(--t-fast) var(-
 .nav-list { list-style: none; display: flex; gap: 1.75rem; align-items: center; }
 .nav-list a { font-size: 0.88rem; font-weight: 500; letter-spacing: 0.02em; position: relative; padding: 0.25rem 0; }
 .nav-list a::after {
-  content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 1px;
-  background: var(--ink); transform: scaleX(0); transform-origin: right;
+  content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 1.5px;
+  background: var(--blue); transform: scaleX(0); transform-origin: right;
   transition: transform var(--t-med) var(--ease);
 }
 .nav-list a:hover::after { transform: scaleX(1); transform-origin: left; }
@@ -154,7 +154,8 @@ a { color: inherit; text-decoration: none; transition: color var(--t-fast) var(-
 .filters { padding: 3rem var(--gutter) 1.5rem; background: var(--cream); border-top: 1px solid rgba(26, 31, 46, 0.08); }
 .filters-inner { max-width: var(--container); margin: 0 auto; }
 .filters-header { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-bottom: 2rem; }
-.section-title { font-family: var(--font-display); font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 300; letter-spacing: -0.02em; color: var(--ink); }
+.section-title { font-family: var(--font-display); font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 300; letter-spacing: -0.02em; color: var(--ink); position: relative; padding-bottom: 0.75rem; }
+.section-title::after { content: ''; position: absolute; bottom: 0; left: 0; width: 2.5rem; height: 2px; background: var(--blue); border-radius: 2px; }
 .section-sub { font-size: 0.9rem; color: var(--warm); font-style: italic; }
 .filter-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; padding-bottom: 0.5rem; }
 .chip {
@@ -164,7 +165,7 @@ a { color: inherit; text-decoration: none; transition: color var(--t-fast) var(-
   transition: all var(--t-fast) var(--ease); white-space: nowrap;
 }
 .chip:hover { border-color: var(--ink); background: rgba(26, 31, 46, 0.04); }
-.chip.active { background: var(--ink); color: var(--cream); border-color: var(--ink); }
+.chip.active { background: var(--blue); color: var(--cream); border-color: var(--blue); }
 
 /* ============ GRID ============ */
 .catalog { padding: 1.5rem var(--gutter) 6rem; }
@@ -186,7 +187,10 @@ a { color: inherit; text-decoration: none; transition: color var(--t-fast) var(-
 .product-image {
   position: relative; aspect-ratio: 3 / 4; overflow: hidden;
   background: var(--cream-dark); border-radius: var(--radius); margin-bottom: 1rem;
+  outline: 2px solid transparent; outline-offset: 2px;
+  transition: outline-color var(--t-fast) var(--ease);
 }
+.product-card:hover .product-image { outline-color: var(--blue); }
 .product-image img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--t-slow) var(--ease); }
 .product-card:hover .product-image img { transform: scale(1.04); }
 .product-badge {
@@ -199,7 +203,7 @@ a { color: inherit; text-decoration: none; transition: color var(--t-fast) var(-
 .product-meta { padding: 0 0.25rem; }
 .product-category { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--warm); margin-bottom: 0.35rem; }
 .product-name { font-family: var(--font-display); font-size: 1.15rem; font-weight: 400; line-height: 1.25; margin-bottom: 0.5rem; color: var(--ink); }
-.product-price { font-size: 1rem; font-weight: 600; color: var(--ink); }
+.product-price { font-size: 1rem; font-weight: 600; color: var(--blue); }
 .product-tags { display: flex; gap: 0.4rem; margin-top: 0.5rem; flex-wrap: wrap; }
 .product-tag { font-size: 0.7rem; color: var(--warm); }
 
@@ -272,7 +276,7 @@ a { color: inherit; text-decoration: none; transition: color var(--t-fast) var(-
 .visit-map { aspect-ratio: 4 / 3; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); background: var(--cream-dark); }
 
 /* ============ FOOTER ============ */
-.site-footer { background: var(--ink); color: var(--cream); padding: 3.5rem var(--gutter) 2rem; }
+.site-footer { background: var(--ink); color: var(--cream); padding: 3.5rem var(--gutter) 2rem; border-top: 3px solid var(--blue); }
 .footer-inner { max-width: var(--container); margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; align-items: start; }
 .footer-brand .logo-text { color: var(--cream); font-size: 2rem; display: block; margin-bottom: 0.5rem; }
 .footer-brand p { font-size: 0.85rem; color: rgba(244, 236, 216, 0.6); }
