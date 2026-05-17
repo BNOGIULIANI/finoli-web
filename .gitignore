@@ -1,0 +1,25 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Variables sensibles
+.env
+.env.local
+.env.production
+
+# Dependencias (no usamos npm pero por si acaso)
+node_modules/
+
+# Vercel
+.vercel

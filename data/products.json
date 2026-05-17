@@ -1,0 +1,365 @@
+{
+  "_instructions": "Para agregar/editar productos: usar el panel admin en /admin.html o editar este archivo directamente. Cada producto necesita un 'id' único. Las imágenes pueden ser URLs de Cloudinary o paths locales.",
+  "products": [
+    {
+      "id": "campera-cuero-001",
+      "name": "Campera de cuero vintage",
+      "category": "Camperas",
+      "price": 48000,
+      "sizes": ["M", "L"],
+      "colors": ["Negro"],
+      "material": "Cuero genuino",
+      "condition": "Impecable",
+      "description": "Clásica campera de cuero negra estilo motociclista. Forro íntegro, cierres originales en perfecto estado. Una pieza atemporal que nunca pasa de moda.",
+      "images": [
+        "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800&q=80"
+      ],
+      "available": true,
+      "stock": 1,
+      "dateAdded": "2025-05-14",
+      "paymentMethods": ["whatsapp", "mercadoPago"]
+    },
+    {
+      "id": "campera-cuero-002",
+      "name": "Chaqueta de aviador con piel",
+      "category": "Camperas",
+      "price": 65000,
+      "sizes": ["L"],
+      "colors": ["Marrón"],
+      "material": "Cuero y piel sintética",
+      "condition": "Muy buena",
+      "description": "Espectacular chaqueta de aviador con interior de piel suave. Calidez y estilo retro garantizados para el invierno.",
+      "images": [
+        "https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?w=800&q=80"
+      ],
+      "available": true,
+      "stock": 1,
+      "dateAdded": "2025-05-12",
+      "paymentMethods": ["whatsapp", "mercadoPago"]
+    },
+    {
+      "id": "campera-roja-001",
+      "name": "Campera bomber roja",
+      "category": "Camperas",
+      "price": 32000,
+      "sizes": ["M"],
+      "colors": ["Rojo"],
+      "material": "Poliéster con forro",
+      "condition": "Muy buena",
+      "description": "Bomber roja vibrante años 90. Detalle bordado en el pecho. Cierre central completo.",
+      "images": [
+        "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80"
+      ],
+      "available": true,
+      "stock": 1,
+      "dateAdded": "2025-05-10",
+      "paymentMethods": ["whatsapp", "mercadoPago"]
+    },
+    {
+      "id": "remera-faraon-001",
+      "name": "Remera con bordado egipcio",
+      "category": "Remeras",
+      "price": 18000,
+      "sizes": ["M", "L"],
+      "colors": ["Negro multicolor"],
+      "material": "Algodón con apliques",
+      "condition": "Excelente",
+      "description": "Pieza única con bordado de figura faraónica en hilos dorados, rojos y turquesas. Una verdadera obra de arte vestible.",
+      "images": [
+        "https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=800&q=80"
+      ],
+      "available": true,
+      "stock": 1,
+      "dateAdded": "2025-05-08",
+      "paymentMethods": ["whatsapp", "mercadoPago"]
+    },
+    {
+      "id": "remera-reyes-001",
+      "name": "Top estampa reyes",
+      "category": "Remeras",
+      "price": 16000,
+      "sizes": ["S", "M"],
+      "colors": ["Multicolor"],
+      "material": "Algodón estampado",
+      "condition": "Muy buena",
+      "description": "Top con estampa surrealista de cartas de poker y reyes. Pieza statement para outfits arriesgados.",
+      "images": [
+        "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=800&q=80"
+      ],
+      "available": true,
+      "stock": 1,
+      "dateAdded": "2025-05-06",
+      "paymentMethods": ["whatsapp", "mercadoPago"]
+    },
+    {
+      "id": "remera-amarilla-001",
+      "name": "Sweater amarillo geométrico",
+      "category": "Remeras",
+      "price": 22000,
+      "sizes": ["M"],
+      "colors": ["Amarillo y azul"],
+      "material": "Lana fina",
+      "condition": "Excelente",
+      "description": "Sweater amarillo con patrón geométrico azul. Mangas largas, calce ajustado.",
+      "images": [
+        "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=800&q=80"
+      ],
+      "available": true,
+      "stock": 1,
+      "dateAdded": "2025-05-15",
+      "paymentMethods": ["whatsapp", "mercadoPago"]
+    },
+    {
+      "id": "camisa-blanca-001",
+      "name": "Camisa lino crema",
+      "category": "Camisas",
+      "price": 19000,
+      "sizes": ["M", "L"],
+      "colors": ["Crema"],
+      "material": "Lino 100%",
+      "condition": "Excelente",
+      "description": "Camisa de lino oversize, ideal para el verano. Caída fluida, cuello clásico.",
+      "images": [
+        "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=800&q=80"
+      ],
+      "available": true,
+      "stock": 1,
+      "dateAdded": "2025-05-11",
+      "paymentMethods": ["whatsapp", "mercadoPago"]
+    },
+    {
+      "id": "camisa-rayas-001",
+      "name": "Camisa rayada vintage",
+      "category": "Camisas",
+      "price": 17000,
+      "sizes": ["S", "M"],
+      "colors": ["Blanco con rayas"],
+      "material": "Algodón",
+      "condition": "Muy buena",
+      "description": "Camisa clásica con rayas verticales finas. Estructura oversize de los años 90.",
+      "images": [
+        "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=800&q=80"
+      ],
+      "available": true,
+      "stock": 1,
+      "dateAdded": "2025-05-09",
+      "paymentMethods": ["whatsapp", "mercadoPago"]
+    },
+    {
+      "id": "camisa-cuadros-001",
+      "name": "Camisa cuadros lila",
+      "category": "Camisas",
+      "price": 16500,
+      "sizes": ["M"],
+      "colors": ["Lila y blanco"],
+      "material": "Algodón flanela",
+      "condition": "Excelente",
+      "description": "Camisa cuadros estilo flannel en tonos lavanda. Suave al tacto, perfecta para entretiempo.",
+      "images": [
+        "https://images.unsplash.com/photo-1620799139507-2a76f79a2f4d?w=800&q=80"
+      ],
+      "available": true,
+      "stock": 1,
+      "dateAdded": "2025-05-07",
+      "paymentMethods": ["whatsapp", "mercadoPago"]
+    },
+    {
+      "id": "pantalon-lila-001",
+      "name": "Pantalón lila tiro alto",
+      "category": "Pantalones",
+      "price": 24000,
+      "sizes": ["S", "M"],
+      "colors": ["Lila"],
+      "material": "Algodón",
+      "condition": "Excelente",
+      "description": "Pantalón de tiro alto en color lila pastel. Calce recto, largo al tobillo.",
+      "images": [
+        "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800&q=80"
+      ],
+      "available": true,
+      "stock": 1,
+      "dateAdded": "2025-05-13",
+      "paymentMethods": ["whatsapp", "mercadoPago"]
+    },
+    {
+      "id": "pantalon-mostaza-001",
+      "name": "Pantalón mostaza palazzo",
+      "category": "Pantalones",
+      "price": 26000,
+      "sizes": ["M", "L"],
+      "colors": ["Mostaza"],
+      "material": "Pana fina",
+      "condition": "Muy buena",
+      "description": "Pantalón palazzo en cálido tono mostaza. Tiro alto, pierna ancha, cintura ajustable.",
+      "images": [
+        "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&q=80"
+      ],
+      "available": true,
+      "stock": 1,
+      "dateAdded": "2025-05-05",
+      "paymentMethods": ["whatsapp", "mercadoPago"]
+    },
+    {
+      "id": "falda-celeste-001",
+      "name": "Falda plisada celeste",
+      "category": "Pantalones",
+      "price": 21000,
+      "sizes": ["S", "M"],
+      "colors": ["Celeste"],
+      "material": "Poliéster satinado",
+      "condition": "Excelente",
+      "description": "Falda midi plisada en celeste cielo. Cintura elástica, caída fluida. Versátil y elegante.",
+      "images": [
+        "https://images.unsplash.com/photo-1577900232427-18219b9166a0?w=800&q=80"
+      ],
+      "available": true,
+      "stock": 1,
+      "dateAdded": "2025-05-14",
+      "paymentMethods": ["whatsapp", "mercadoPago"]
+    },
+    {
+      "id": "tapado-marron-001",
+      "name": "Tapado de gamuza marrón",
+      "category": "Tapados y abrigos",
+      "price": 55000,
+      "sizes": ["M", "L"],
+      "colors": ["Marrón"],
+      "material": "Gamuza genuina",
+      "condition": "Muy buena",
+      "description": "Tapado largo de gamuza color tabaco. Doble botonadura, cintura definida. Clásico setentoso impecable.",
+      "images": [
+        "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=800&q=80"
+      ],
+      "available": true,
+      "stock": 1,
+      "dateAdded": "2025-05-04",
+      "paymentMethods": ["whatsapp", "mercadoPago"]
+    },
+    {
+      "id": "tapado-color-001",
+      "name": "Tapado capa multicolor",
+      "category": "Tapados y abrigos",
+      "price": 42000,
+      "sizes": ["Único"],
+      "colors": ["Rojo, negro y amarillo"],
+      "material": "Lana"
+,      "condition": "Excelente",
+      "description": "Tapado estilo capa con paneles en bloques de color. Pieza arquitectónica de los 80.",
+      "images": [
+        "https://images.unsplash.com/photo-1548126032-079a0fb0099d?w=800&q=80"
+      ],
+      "available": true,
+      "stock": 1,
+      "dateAdded": "2025-05-02",
+      "paymentMethods": ["whatsapp", "mercadoPago"]
+    },
+    {
+      "id": "cartera-blanca-001",
+      "name": "Cartera blanca con cadena",
+      "category": "Accesorios",
+      "price": 28000,
+      "sizes": ["Único"],
+      "colors": ["Blanco"],
+      "material": "Símil cuero",
+      "condition": "Muy buena",
+      "description": "Cartera estilo Chanel en blanco impoluto, cadena plateada gruesa. Estado casi nuevo.",
+      "images": [
+        "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800&q=80"
+      ],
+      "available": true,
+      "stock": 1,
+      "dateAdded": "2025-05-10",
+      "paymentMethods": ["whatsapp", "mercadoPago"]
+    },
+    {
+      "id": "cartera-negra-001",
+      "name": "Cartera negra con cadena",
+      "category": "Accesorios",
+      "price": 24000,
+      "sizes": ["Único"],
+      "colors": ["Negro"],
+      "material": "Símil cuero",
+      "condition": "Excelente",
+      "description": "Cartera de mano clásica en negro con cierre dorado y cadena fina. Atemporal.",
+      "images": [
+        "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=800&q=80"
+      ],
+      "available": true,
+      "stock": 1,
+      "dateAdded": "2025-05-08",
+      "paymentMethods": ["whatsapp", "mercadoPago"]
+    },
+    {
+      "id": "cartera-marron-001",
+      "name": "Cartera marrón estructurada",
+      "category": "Accesorios",
+      "price": 22000,
+      "sizes": ["Único"],
+      "colors": ["Marrón"],
+      "material": "Cuero",
+      "condition": "Muy buena",
+      "description": "Cartera de cuero marrón con cierre dorado tipo herradura. Diseño estructurado años 80.",
+      "images": [
+        "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80"
+      ],
+      "available": true,
+      "stock": 1,
+      "dateAdded": "2025-05-06",
+      "paymentMethods": ["whatsapp", "mercadoPago"]
+    },
+    {
+      "id": "libro-bosque-001",
+      "name": "Libro 'Baño de Bosque'",
+      "category": "Otros",
+      "price": 14000,
+      "sizes": ["Único"],
+      "colors": ["Verde ilustrado"],
+      "material": "Tapa dura, papel ilustración",
+      "condition": "Como nuevo",
+      "description": "Libro ilustrado sobre la práctica japonesa del shinrin-yoku. Ilustraciones de Lieke van der Vorst. Una joya para amantes de la naturaleza y el diseño.",
+      "images": [
+        "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=800&q=80"
+      ],
+      "available": true,
+      "stock": 1,
+      "dateAdded": "2025-05-03",
+      "paymentMethods": ["whatsapp", "mercadoPago"]
+    },
+    {
+      "id": "libro-jung-001",
+      "name": "Libro 'El hombre y sus símbolos' - Jung",
+      "category": "Otros",
+      "price": 12000,
+      "sizes": ["Único"],
+      "colors": ["Beige y rojo"],
+      "material": "Tapa blanda",
+      "condition": "Muy buena",
+      "description": "Edición clásica del libro de Carl G. Jung. Páginas amarillentas con el encanto del tiempo.",
+      "images": [
+        "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80"
+      ],
+      "available": true,
+      "stock": 1,
+      "dateAdded": "2025-05-01",
+      "paymentMethods": ["whatsapp", "mercadoPago"]
+    },
+    {
+      "id": "campera-verde-001",
+      "name": "Campera windbreaker años 90",
+      "category": "Camperas",
+      "price": 28000,
+      "sizes": ["L"],
+      "colors": ["Verde, azul y blanco"],
+      "material": "Nylon",
+      "condition": "Excelente",
+      "description": "Windbreaker noventoso con bloques de color saturado. Capucha plegable, cintura elastizada.",
+      "images": [
+        "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80"
+      ],
+      "available": true,
+      "stock": 1,
+      "dateAdded": "2025-04-30",
+      "paymentMethods": ["whatsapp", "mercadoPago"]
+    }
+  ]
+}

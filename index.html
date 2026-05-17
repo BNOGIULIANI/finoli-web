@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="FINOLI · Vintage & fast fashion en Buenos Aires. Av. Santa Fe 2729, Galería Patio del Liceo." />
+  <meta name="theme-color" content="#1E3A6E" />
+
+  <title>FINOLI · Vintage & fast fashion</title>
+
+  <!-- Open Graph (compartido en WhatsApp, IG, etc.) -->
+  <meta property="og:title" content="FINOLI · Vintage & fast fashion" />
+  <meta property="og:description" content="Prendas únicas en Buenos Aires. Galería Patio del Liceo, Local 28." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts: Fraunces (display serif vintage) + DM Sans (body moderno limpio) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+</head>
+
+<body>
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#" class="logo" aria-label="FINOLI — Inicio">
+        <svg class="logo-mark" viewBox="0 0 60 60" aria-hidden="true">
+          <path d="M30 8 C 18 8, 8 18, 8 32 C 8 42, 14 50, 22 52 L 38 52 C 46 50, 52 42, 52 32 C 52 18, 42 8, 30 8 Z M 14 28 L 18 44 M 22 22 L 22 46 M 30 18 L 30 48 M 38 22 L 38 46 M 46 28 L 42 44" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+          <circle cx="30" cy="36" r="8" fill="currentColor" />
+        </svg>
+        <span class="logo-text">finoli</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Categorías">
+        <button class="nav-toggle" aria-label="Abrir menú" id="nav-toggle">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-list" id="nav-list">
+          <li><a href="#catalog" data-filter="all">Todo</a></li>
+          <li><a href="#catalog" data-filter="Camisas">Camisas</a></li>
+          <li><a href="#catalog" data-filter="Remeras">Remeras</a></li>
+          <li><a href="#catalog" data-filter="Tapados y abrigos">Tapados</a></li>
+          <li><a href="#catalog" data-filter="Camperas">Camperas</a></li>
+          <li><a href="#catalog" data-filter="Pantalones">Pantalones</a></li>
+          <li><a href="#catalog" data-filter="Accesorios">Accesorios</a></li>
+          <li><a href="#catalog" data-filter="Otros">Otros</a></li>
+          <li><a href="#visitanos">Visitanos</a></li>
+        </ul>
+      </nav>
+
+      <button class="cart-btn" id="cart-toggle" aria-label="Abrir carrito">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M3 3h2l2.5 12.5a2 2 0 0 0 2 1.6h9a2 2 0 0 0 2-1.6L22 7H6" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="9" cy="20" r="1.5" />
+          <circle cx="18" cy="20" r="1.5" />
+        </svg>
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="kicker">Buenos Aires · desde 2024</p>
+        <h1 class="hero-title">
+          Prendas con
+          <em>historia</em>,
+          <br />curadas a mano.
+        </h1>
+        <p class="hero-sub">
+          Vintage & fast fashion en el corazón del Patio del Liceo. Cada pieza es única, de segunda mano, en excelentes condiciones.
+        </p>
+        <div class="hero-actions">
+          <a href="#catalog" class="btn btn-primary">Ver colección</a>
+          <a href="#visitanos" class="btn btn-ghost">Visitanos</a>
+        </div>
+      </div>
+      <div class="hero-graphic" aria-hidden="true">
+        <div class="pearl">
+          <div class="pearl-shine"></div>
+        </div>
+        <svg class="shell" viewBox="0 0 400 400">
+          <path d="M200 60 C 110 60, 50 130, 50 230 C 50 300, 90 350, 150 365 L 250 365 C 310 350, 350 300, 350 230 C 350 130, 290 60, 200 60 Z" fill="none" stroke="currentColor" stroke-width="3" />
+          <path d="M90 200 L 110 320" fill="none" stroke="currentColor" stroke-width="2" />
+          <path d="M135 170 L 135 340" fill="none" stroke="currentColor" stroke-width="2" />
+          <path d="M180 150 L 180 355" fill="none" stroke="currentColor" stroke-width="2" />
+          <path d="M225 150 L 225 355" fill="none" stroke="currentColor" stroke-width="2" />
+          <path d="M270 170 L 270 340" fill="none" stroke="currentColor" stroke-width="2" />
+          <path d="M310 200 L 290 320" fill="none" stroke="currentColor" stroke-width="2" />
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FILTROS ============ -->
+  <section class="filters" id="catalog">
+    <div class="filters-inner">
+      <div class="filters-header">
+        <h2 class="section-title">La colección</h2>
+        <p class="section-sub" id="result-count">Cargando piezas...</p>
+      </div>
+      <div class="filter-chips" role="tablist" aria-label="Filtrar por categoría">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">Todo</button>
+        <button class="chip" data-filter="Camisas" role="tab">Camisas</button>
+        <button class="chip" data-filter="Remeras" role="tab">Remeras</button>
+        <button class="chip" data-filter="Tapados y abrigos" role="tab">Tapados y abrigos</button>
+        <button class="chip" data-filter="Camperas" role="tab">Camperas</button>
+        <button class="chip" data-filter="Pantalones" role="tab">Pantalones</button>
+        <button class="chip" data-filter="Accesorios" role="tab">Accesorios</button>
+        <button class="chip" data-filter="Otros" role="tab">Otros</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GRID DE PRODUCTOS ============ -->
+  <main class="catalog">
+    <div class="catalog-inner">
+      <div class="product-grid" id="product-grid" aria-live="polite">
+        <div class="loading">Cargando colección...</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ============ VISITANOS ============ -->
+  <section class="visit" id="visitanos">
+    <div class="visit-inner">
+      <div class="visit-text">
+        <p class="kicker">El local</p>
+        <h2 class="section-title">Visitanos en Patio del Liceo</h2>
+        <p class="visit-address">
+          Av. Santa Fe 2729 <br />
+          Local 28, Galería Patio del Liceo <br />
+          Ciudad Autónoma de Buenos Aires
+        </p>
+        <p class="visit-hours">
+          <strong>Lun a Sáb</strong> · 12 a 19 hs
+        </p>
+        <div class="visit-actions">
+          <a href="https://wa.me/541167192383" class="btn btn-primary" target="_blank" rel="noopener">
+            Escribinos por WhatsApp
+          </a>
+          <a href="https://instagram.com/casafinoli" class="btn btn-ghost" target="_blank" rel="noopener">
+            @casafinoli
+          </a>
+        </div>
+      </div>
+      <div class="visit-map">
+        <iframe
+          src="https://www.google.com/maps?q=Av.+Santa+Fe+2729,+Buenos+Aires&output=embed"
+          width="100%"
+          height="100%"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Mapa de FINOLI"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-text">finoli</span>
+        <p>Vintage & fast fashion · Buenos Aires</p>
+      </div>
+      <div class="footer-meta">
+        <a href="https://wa.me/541167192383" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://instagram.com/casafinoli" target="_blank" rel="noopener">Instagram</a>
+        <a href="admin.html">Admin</a>
+      </div>
+      <p class="footer-credit">© 2024 FINOLI. Curado con amor.</p>
+    </div>
+  </footer>
+
+  <!-- ============ MODAL: VISTA DETALLADA ============ -->
+  <div class="modal" id="product-modal" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" data-close-modal aria-label="Cerrar">×</button>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ============ CARRITO LATERAL ============ -->
+  <aside class="cart-panel" id="cart-panel" hidden>
+    <div class="cart-backdrop" data-close-cart></div>
+    <div class="cart-content" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <header class="cart-header">
+        <h3 id="cart-title">Tu selección</h3>
+        <button class="cart-close" data-close-cart aria-label="Cerrar carrito">×</button>
+      </header>
+      <div class="cart-items" id="cart-items">
+        <p class="cart-empty">Todavía no agregaste piezas.</p>
+      </div>
+      <footer class="cart-footer">
+        <div class="cart-total">
+          <span>Total</span>
+          <strong id="cart-total">$0</strong>
+        </div>
+        <p class="cart-note">El retiro es en el local. La compra se confirma por WhatsApp.</p>
+        <button class="btn btn-primary btn-block" id="checkout-whatsapp" disabled>
+          Finalizar por WhatsApp
+        </button>
+        <button class="btn btn-mp btn-block" id="checkout-mp" hidden disabled>
+          Pagar con Mercado Pago
+        </button>
+      </footer>
+    </div>
+  </aside>
+
+  <!-- Toast notifications -->
+  <div class="toast" id="toast" hidden></div>
+
+  <!-- Scripts -->
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

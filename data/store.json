@@ -1,0 +1,27 @@
+{
+  "storeInfo": {
+    "name": "FINOLI",
+    "subtitle": "Vintage & fast fashion",
+    "address": "Av. Santa Fe 2729, Local 28, Galería Patio del Liceo",
+    "city": "Ciudad Autónoma de Buenos Aires",
+    "country": "Argentina",
+    "hours": "Lun a Sáb de 12 a 19hs",
+    "whatsapp": "+541167192383",
+    "email": "casafinoli@gmail.com",
+    "instagram": "https://instagram.com/casafinoli"
+  },
+  "mercadoPago": {
+    "enabled": false,
+    "publicKey": null,
+    "_comment": "Cuando se quiera activar Mercado Pago: 1) Cambiar 'enabled' a true, 2) Pegar la PUBLIC KEY (no la access token) de la cuenta MP de FINOLI. La estructura del flujo está lista en app.js."
+  },
+  "categories": [
+    "Camisas",
+    "Remeras",
+    "Tapados y abrigos",
+    "Camperas",
+    "Pantalones",
+    "Accesorios",
+    "Otros"
+  ]
+}
